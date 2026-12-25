@@ -1,0 +1,9 @@
+{
+  "name": "seven-hours",
+  "displayName": "Seven Hours",
+  "version": "0.2.0",
+  "description": "Hand Claude a job before bed and wake up to finished work, or to the exact reason it isn't finished. A pre-flight check, a night protocol and a morning report.",
+  "author": { "name": "Seven Hours" },
+  "license": "MIT",
+  "keywords": ["overnight", "unattended", "autonomous", "founders", "preflight", "briefs", "morning-report"]
+}
