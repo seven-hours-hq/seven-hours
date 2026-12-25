@@ -1,0 +1,3 @@
+# Seven Hours keeps its night log and ledger here; they do not belong in a commit
+night/
+.DS_Store
