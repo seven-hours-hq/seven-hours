@@ -1,0 +1,9 @@
+{
+  "name": "seven-hours-guard",
+  "displayName": "Seven Hours Guard",
+  "version": "0.2.0",
+  "description": "Optional companion to Seven Hours. Two small shell hooks: one asks Claude to keep going until the morning report exists, the other keeps a local ledger of what ran during the night.",
+  "author": { "name": "Seven Hours" },
+  "license": "MIT",
+  "keywords": ["overnight", "unattended", "hooks", "stop-guard", "ledger"]
+}
