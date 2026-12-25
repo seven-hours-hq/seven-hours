@@ -1,0 +1,19 @@
+{
+  "name": "seven-hours",
+  "description": "Seven Hours: hand Claude a job before bed and wake up to finished work, or to the exact reason it isn't finished.",
+  "owner": {
+    "name": "Seven Hours"
+  },
+  "plugins": [
+    {
+      "name": "seven-hours",
+      "source": "./plugin",
+      "description": "Hand Claude a job before bed and wake up to finished work, or to the exact reason it isn't finished. A pre-flight check, a night protocol and a morning report. Three skills, text only."
+    },
+    {
+      "name": "seven-hours-guard",
+      "source": "./guard",
+      "description": "Optional companion to Seven Hours. Two small shell hooks: one asks Claude to keep going until the morning report exists, the other keeps a local ledger of what ran during the night."
+    }
+  ]
+}
